@@ -1354,3 +1354,7 @@ This distribution is a modified fork of
 ## Disclaimer
 
 This software is for **educational and research purposes only**. It is not financial advice. Trading involves substantial risk of loss. Past performance is not indicative of future results. Use at your own risk.
+
+---
+
+**More from Moddy:** [the whole portfolio — every project and page in one place →](https://moddys.net/portfolio/)
